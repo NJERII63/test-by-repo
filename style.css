@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: white;
+  transition: background-color 0.5s ease;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 10px;
+  bottom: 0 0 10px rgba(0,0,0,0.1);
+  display: inline-block;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+#colorButton {
+  background: #4CAF50;
+  color: white;
+}
+
+#resetButton {
+  background-color: brown;
+  color: white;
+}
+
+#constantButton {
+  background-color: blueviolet;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.8;
+}
